@@ -1,0 +1,37 @@
+
+/* Crimson teams */
+.crimson {
+    color: crimson;
+}
+
+/* Green teams */
+.green-team {
+    color: green;
+}
+
+/* Michigan Maize */
+.maize {
+    color: #FFCB05;
+}
+
+/* Red teams */
+.red-team {
+    color: red;
+}
+
+/* Texas Burnt Orange */
+.burnt-orange {
+    color: #BF5700;
+}
+
+/* Yes button */
+#yesButton {
+    background-color: green;
+    color: white;
+}
+
+/* No button */
+#noButton {
+    background-color: red;
+    color: white;
+}
