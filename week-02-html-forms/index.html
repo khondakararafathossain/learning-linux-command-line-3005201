@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer Food Order Form</title>
+</head>
+<body>
+
+    <h1>Customer Food Order Form</h1>
+
+    <p>Please complete the form below to submit your food preference.</p>
+
+    <form action="#" method="post">
+
+        <label for="firstName">First Name:</label>
+        <input type="text" id="firstName" name="firstName"
+               minlength="2" maxlength="30" required>
+        <br><br>
+
+        <label for="lastName">Last Name:</label>
+        <input type="text" id="lastName" name="lastName"
+               minlength="2" maxlength="30" required>
+        <br><br>
+
+        <label for="foodChoice">Food Preference:</label>
+        <select id="foodChoice" name="foodChoice" required>
+            <option value="">-- Select a food option --</option>
+            <option value="chicken">Chicken</option>
+            <option value="beef">Beef</option>
+            <option value="fish">Fish</option>
+        </select>
+        <br><br>
+
+        <label for="allergies">Allergy Information:</label>
+        <br>
+        <textarea id="allergies" name="allergies" rows="5" cols="40"
+                  placeholder="List any allergies here. If none, leave blank."></textarea>
+        <br><br>
+
+        <button type="submit">Send Order</button>
+
+    </form>
+
+    <p>Learn more about healthy food choices at
+        <a href="https://www.myplate.gov/">MyPlate</a>.
+    </p>
+
+</body>
+</html>
