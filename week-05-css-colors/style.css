@@ -1,0 +1,26 @@
+
+/* Style the main heading */
+h1 {
+    color: green;
+}
+
+/* Style the second heading */
+h2 {
+    color: purple;
+}
+
+/* Style all paragraphs */
+p {
+    background-color: lightblue;
+    color: darkblue;
+    padding: 10px;
+}
+
+/* Style the button */
+button {
+    background-color: blue;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+}
